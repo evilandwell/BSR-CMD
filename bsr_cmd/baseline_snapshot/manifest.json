@@ -1,0 +1,30 @@
+{
+  "snapshot_id": "bsr_cmd_five_datasets_v1",
+  "purpose": "Verify the SP-CMD five-loss training implementation and dataset preparation sources.",
+  "files": [
+    {
+      "file": "cifar20.py",
+      "sha256": "6c532d0300a7cd6c3fafab569401e0bf3e72b8e14232b6d2735037e3e4181537"
+    },
+    {
+      "file": "shared_prototype_guided_cross_modal_mutual_distillation.py",
+      "sha256": "32116178fa355b906fd6c8d44d2ff9c2cbb0baf75c30f1600fbce8b3e5ce2244"
+    },
+    {
+      "file": "dis_config.py",
+      "sha256": "da310d5357b8cce54d763372b0507a90517c0fb5116baee083d122d5345c4ff7"
+    },
+    {
+      "file": "imagenet_subsets.py",
+      "sha256": "ef97d92b29ec36bda5114415cc4a3f6395f942ee04a762087b98abce59a55909"
+    },
+    {
+      "file": "vision_model_config.py",
+      "sha256": "4a2ca1a61285aa45f202fa1eb754c13b213f2b9457a71097a00cc34cd13735e7"
+    },
+    {
+      "file": "vision_model_dataset_descriptions.py",
+      "sha256": "d8f4efdc15812ee91fc4d41752c83930e0025b9da31ea44361fbde24b4a03159"
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+# Keep archived source fingerprints stable across platforms.
+bsr_cmd/baseline_snapshot/** -text

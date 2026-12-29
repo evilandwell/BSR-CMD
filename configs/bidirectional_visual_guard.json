@@ -1,0 +1,12 @@
+{
+  "neighbors_per_fold": 15,
+  "radius_neighbors": 120,
+  "minimum_votes": 5,
+  "minimum_support": 0.8,
+  "pairwise_probability": 0.99,
+  "model_confirmation_confidence": 0.9,
+  "image_edge": 448,
+  "attempts_per_stage": 2,
+  "provider": "qwen",
+  "model": "qwen3.8-flash"
+}

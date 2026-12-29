@@ -1,0 +1,24 @@
+{
+  "dataset": "imagenet_dogs",
+  "split": "train",
+  "samples": 19500,
+  "n_clusters": 15,
+  "seed": 43,
+  "clip_model": "ViT-B/32",
+  "vlm_model": "qwen3.8-flash",
+  "dinov2_model": "facebook/dinov2-base",
+  "tpvr_fraction": 0.2,
+  "tpvr_neighbors": 30,
+  "tpvr_confidence": 0.85,
+  "anchor_weight": 0.6,
+  "overrides": {
+    "EPOCHS": 100,
+    "V2_CONTRASTIVE_CHUNK_SIZE": 1024,
+    "LAMBDA_MUTUAL": 0.3,
+    "MUTUAL_TEMPERATURE": 3.0,
+    "V2_LAMBDA_ALIGN": 1.0,
+    "V2_LAMBDA_ASSIGNMENT_CONSISTENCY": 0.2,
+    "V2_ASSIGNMENT_TEMPERATURE": 0.2,
+    "V2_BALANCE_TEMPERATURE": 0.1
+  }
+}
